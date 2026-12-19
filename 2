@@ -1,0 +1,860 @@
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+
+
+*******************************************************************************
+*                                                                             *
+*      MCP Server Bridge Attached (enabled , not running, not connected)      *
+*                                                                             *
+*******************************************************************************
+
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.031 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\CrashDumps\MGSDelta-Win64-Shipping.exe_261220_003239.dmp]
+User Mini Dump File with Full Memory : Only application data is available
+
+Comment: '
+*** procdump64.exe  -accepteula -ma -e -w MGSDelta-Win64-Shipping.exe C:\CrashDumps
+*** Unhandled exception: C0000005.ACCESS_VIOLATION'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+Symbol search path is: srv*
+Executable search path is: 
+Windows 10 Version 19045 MP (8 procs) Free x64
+Product: WinNt, suite: SingleUserTS Personal
+Edition build lab: 19041.1.amd64fre.vb_release.191206-1406
+Debug session time: Sun Dec 20 00:32:39.000 2026 (UTC + 1:00)
+System Uptime: 0 days 12:40:52.974
+Process Uptime: 0 days 0:00:04.000
+................................................................
+......................................
+Loading unloaded module list
+.........
+This dump file has an exception of interest stored in it.
+The stored exception information can be accessed via .ecxr
+(180c.2ea0): Access violation - code c0000005 (first/second chance not available)
+For analysis of this file, run !analyze -v
+ntdll!RtlDispatchException+0x3e:
+00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????
+0:000> !analyze -v
+................................................................
+......................................
+Loading unloaded module list
+.........
+*******************************************************************************
+*                                                                             *
+*                        Exception Analysis                                   *
+*                                                                             *
+*******************************************************************************
+
+
+KEY_VALUES_STRING: 1
+
+    Key  : AV.InvalidStackAccess
+    Value: 1
+
+    Key  : AV.Type
+    Value: Write
+
+    Key  : Analysis.CPU.mSec
+    Value: 9843
+
+    Key  : Analysis.Elapsed.mSec
+    Value: 56819
+
+    Key  : Analysis.IO.Other.Mb
+    Value: 42
+
+    Key  : Analysis.IO.Read.Mb
+    Value: 1
+
+    Key  : Analysis.IO.Write.Mb
+    Value: 60
+
+    Key  : Analysis.Init.CPU.mSec
+    Value: 1281
+
+    Key  : Analysis.Init.Elapsed.mSec
+    Value: 31197
+
+    Key  : Analysis.Memory.CommitPeak.Mb
+    Value: 2518
+
+    Key  : Analysis.Version.DbgEng
+    Value: 10.0.29708.1000
+
+    Key  : Analysis.Version.Description
+    Value: 10.2608.26.1 amd64fre
+
+    Key  : Analysis.Version.Ext
+    Value: 1.2608.26.1
+
+    Key  : Failure.Bucket
+    Value: INVALID_STACK_ACCESS_INVALID_POINTER_WRITE_c0000005_dbgcore.dll!Win32LiveSystemProvider::TibGetThreadTebInfo
+
+    Key  : Failure.Exception.Code
+    Value: 0xc0000005
+
+    Key  : Failure.Exception.IP.Address
+    Value: 0x7ffff3c2234e
+
+    Key  : Failure.Exception.IP.Module
+    Value: ntdll
+
+    Key  : Failure.Exception.IP.Offset
+    Value: 0x5234e
+
+    Key  : Failure.Hash
+    Value: {77d24e26-9a76-c76e-0272-490cf87dcc47}
+
+    Key  : Failure.ProblemClass.Primary
+    Value: INVALID_STACK_ACCESS
+
+    Key  : Faulting.IP.Type
+    Value: Paged
+
+    Key  : Timeline.OS.Boot.DeltaSec
+    Value: 45652
+
+    Key  : Timeline.Process.Day.DeltaSec
+    Value: 1959
+
+    Key  : Timeline.Process.Start.DeltaSec
+    Value: 4
+
+    Key  : WER.OS.Branch
+    Value: vb_release
+
+    Key  : WER.OS.Platform
+    Value: Windows
+
+    Key  : WER.OS.Version
+    Value: 10.0.19045.1
+
+    Key  : WER.Process.Name
+    Value: MGSDelta-Win64-Shipping.exe
+
+    Key  : WER.Process.Version
+    Value: 1.1.1.0
+
+
+FILE_IN_CAB:  MGSDelta-Win64-Shipping.exe_261220_003239.dmp
+
+COMMENT:  
+*** procdump64.exe  -accepteula -ma -e -w MGSDelta-Win64-Shipping.exe C:\CrashDumps
+*** Unhandled exception: C0000005.ACCESS_VIOLATION
+
+NTGLOBALFLAG:  0
+
+APPLICATION_VERIFIER_FLAGS:  0
+
+CONTEXT:  (.ecxr)
+rax=000000c08131b000 rbx=0000000000000000 rcx=000000c081401670
+rdx=000000c081401180 rsi=000001d7adbc3550 rdi=000000c081402b00
+rip=00007ffff3c2234e rsp=000000c081400f70 rbp=000000c081400fb0
+ r8=000000c08131c000  r9=000001d7adbc3570 r10=000000c081400000
+r11=000000c081400000 r12=000001d7adbc3570 r13=000001d7adbe0080
+r14=ffffffffffffffff r15=000000c081401180
+iopl=0         nv up ei pl zr na pe nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010246
+ntdll!RtlDispatchException+0x3e:
+00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????
+Resetting default scope
+
+EXCEPTION_RECORD:  (.exr -1)
+ExceptionAddress: 00007ffff3c2234e (ntdll!RtlDispatchException+0x000000000000003e)
+   ExceptionCode: c0000005 (Access violation)
+  ExceptionFlags: 00000000
+NumberParameters: 2
+   Parameter[0]: 0000000000000001
+   Parameter[1]: 000000c081400ff0
+Attempt to write to address 000000c081400ff0
+
+PROCESS_NAME:  MGSDelta-Win64-Shipping.exe
+
+WRITE_ADDRESS:  000000c081400ff0 
+
+ERROR_CODE: (NTSTATUS) 0xc0000005 - The instruction at 0x%p referenced memory at 0x%p. The memory could not be %s.
+
+EXCEPTION_CODE: (NTSTATUS) 0xc0000005 - The instruction at 0x%p referenced memory at 0x%p. The memory could not be %s.
+
+EXCEPTION_CODE_STR:  c0000005
+
+EXCEPTION_PARAMETER1:  0000000000000001
+
+EXCEPTION_PARAMETER2:  000000c081400ff0
+
+STACK_TEXT:  
+000000c0`81400f70 00007fff`f3c714ce     : 00001fa4`0010001f 0053002b`002b0033 000001d7`adbc08a8 00000000`00000000 : ntdll!RtlDispatchException+0x3e
+000000c0`81401180 00007fff`d15c36c8     : 00000000`00000000 00000000`00000246 00007fff`d15b1032 000001d7`adbc3580 : ntdll!KiUserExceptionDispatch+0x2e
+000000c0`81401928 00007fff`d15b1032     : 000001d7`adbc3580 ffffffff`ffffffff 000000c0`81402b00 000001d7`adbc3550 : dbgcore!_chkstk+0x38
+000000c0`81401940 00007fff`d15bddf5     : 000001d7`adbc08a8 00000000`00000be4 00004116`95a046ff 00000000`00000000 : dbgcore!Win32LiveSystemProvider::TibGetThreadTebInfo+0x12
+000000c0`81401970 00007fff`d15b4b21     : 000001d7`adbc34f0 000001d7`adbc34f0 00000000`00000002 000000c0`81402b50 : dbgcore!NtWin32LiveSystemProvider::GetThreadTebInfo+0xd5
+000000c0`814019e0 00007fff`d15b7b2c     : 000000c0`81402b50 00000000`00000168 000000c0`81402b50 00000000`00000168 : dbgcore!GenAllocateThreadObject+0x29d
+000000c0`814022c0 00007fff`d15a641a     : 00000000`00000000 000000c0`81402630 00000000`00000000 00000000`00021144 : dbgcore!GenGetProcessInfo+0x1c4
+000000c0`81402530 00007fff`d15a6eeb     : 00000000`00000000 00000000`00000000 000001d7`adbc0888 000001d7`adbc0860 : dbgcore!MiniDumpProvideDump+0x486
+000000c0`81402d80 00007fff`9ad6c138     : 00000000`00000000 00000000`00000000 000001d7`a2bdf610 00000000`00000000 : dbgcore!MiniDumpWriteDump+0x27b
+000000c0`81402e80 00007fff`9ad9fc51     : 000000c0`814030e0 00007fff`9ad571c2 00000000`00000000 00007fff`9adb4f5c : sl_interposer!slGetNewFrameToken+0x11668
+000000c0`81403070 00007fff`d2b3a9c0     : 00007fff`9ad571c2 00000000`00000001 00007fff`9adc95b8 00000000`00000000 : sl_interposer!vkGetInstanceProcAddr+0x21ca1
+000000c0`814030b0 00007fff`f3c729bf     : 00007fff`9ad9f8e6 00000000`00000000 00000000`00000000 000000c0`81403700 : VCRUNTIME140!__C_specific_handler+0xa0
+000000c0`81403140 00007fff`f3c22554     : 00000000`00000000 000000c0`814036b0 000000c0`81403d70 00000000`00000000 : ntdll!RtlpExecuteHandlerForException+0xf
+000000c0`81403170 00007fff`f3c714ce     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlDispatchException+0x244
+000000c0`81403880 00007fff`f3bed1f0     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!KiUserExceptionDispatch+0x2e
+000000c0`81404000 00007fff`f3bed00a     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlpLocateActivationContextSection+0xf4
+000000c0`814040a0 00007fff`f3bec773     : 00000000`00000000 000000c0`81404150 000000c0`81404161 000000c0`81404240 : ntdll!RtlpFindNextActivationContextSection+0xaa
+000000c0`81404100 00007fff`f3bec368     : 000000c0`81404380 000000c0`81404600 000000c0`8131b000 000000c0`81404210 : ntdll!RtlFindActivationContextSectionString+0xb3
+000000c0`814041c0 00007fff`f3beac3f     : 00000000`00000000 00000000`00000000 000000c0`81404610 00000000`00000000 : ntdll!sxsisol_SearchActCtxForDllName+0xb4
+000000c0`81404330 00007fff`f3bea613     : 00000000`00000000 000000c0`81404701 000001d7`a2b00000 000000c0`81404870 : ntdll!RtlDosApplyFileIsolationRedirection_Ustr+0x25f
+000000c0`814045b0 00007fff`f3bea3ac     : 00000000`00000000 000000c0`81404760 000001d7`a2b96f00 000000c0`81404704 : ntdll!LdrpApplyFileNameRedirection+0xff
+000000c0`81404650 00007fff`f3be6d02     : 000001d7`a2b96f00 000000c0`81404ad0 000001d7`a2b96f00 00007ff6`00800000 : ntdll!LdrpPreprocessDllName+0x4c
+000000c0`814046c0 00007fff`f3c00519     : 00000000`c000022d 000000c0`81404ad0 00007ff6`a0e74010 000001d7`a2b96f00 : ntdll!LdrpLoadForwardedDll+0xfa
+000000c0`814049d0 00007fff`f3c000a5     : 00000000`00000009 000001d7`a2b96f00 00000000`00000000 00000000`00000000 : ntdll!LdrpResolveProcedureAddress+0x125
+000000c0`81404b20 00007fff`f14a3c1c     : 00000000`00000019 00000000`00000000 00000000`008c008a 000001d7`abd3fa50 : ntdll!LdrGetProcedureAddressForCaller+0x2e5
+000000c0`81404c80 00007ff6`9fe4b07f     : 00000000`00009fbd 00000000`00000000 000000c0`81404d09 00000000`00000000 : KERNELBASE!GetProcAddressForCaller+0x6c
+000000c0`81404cd0 00007ff6`9fe4b4a3     : 00000000`00009fbd 000000c0`81404db0 00000000`00009fbd 00007ff6`a23f3f78 : MGSDelta_Win64_Shipping!NVSDK_NGX_Parameter_SetVoidPointer+0x1bef
+000000c0`81404d70 00007ff6`9fe4ea41     : 00630073`00610000 000000c0`81f7d0a0 00007fff`efa1b230 000000c0`81f7cd20 : MGSDelta_Win64_Shipping!NVSDK_NGX_Parameter_SetVoidPointer+0x2013
+000000c0`81405000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0x81
+000000c0`81405180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81405f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81406f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81407e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+000000c0`81408d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+
+STACK_COMMAND: ~0s; .ecxr ; kb
+
+IP_IN_PAGED_CODE: 
+ntdll!RtlDispatchException+3e
+00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx
+
+SYMBOL_NAME:  dbgcore!Win32LiveSystemProvider::TibGetThreadTebInfo+12
+
+MODULE_NAME: dbgcore
+
+IMAGE_NAME:  dbgcore.dll
+
+FAILURE_BUCKET_ID:  INVALID_STACK_ACCESS_INVALID_POINTER_WRITE_c0000005_dbgcore.dll!Win32LiveSystemProvider::TibGetThreadTebInfo
+
+OS_VERSION:  10.0.19045.1
+
+BUILDLAB_STR:  vb_release
+
+OSPLATFORM_TYPE:  x64
+
+OSNAME:  Windows 10
+
+IMAGE_VERSION:  6.2.19041.7725
+
+FAILURE_ID_HASH:  {77d24e26-9a76-c76e-0272-490cf87dcc47}
+
+Followup:     MachineOwner
+---------
+
+0:000> .ecxr
+rax=000000c08131b000 rbx=0000000000000000 rcx=000000c081401670
+rdx=000000c081401180 rsi=000001d7adbc3550 rdi=000000c081402b00
+rip=00007ffff3c2234e rsp=000000c081400f70 rbp=000000c081400fb0
+ r8=000000c08131c000  r9=000001d7adbc3570 r10=000000c081400000
+r11=000000c081400000 r12=000001d7adbc3570 r13=000001d7adbe0080
+r14=ffffffffffffffff r15=000000c081401180
+iopl=0         nv up ei pl zr na pe nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00010246
+ntdll!RtlDispatchException+0x3e:
+00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????
+0:000> kv
+  *** Stack trace for last set context - .thread/.cxr resets it
+ # Child-SP          RetAddr               : Args to Child                                                           : Call Site
+00 000000c0`81400f70 00007fff`f3c714ce     : 00001fa4`0010001f 0053002b`002b0033 000001d7`adbc08a8 00000000`00000000 : ntdll!RtlDispatchException+0x3e
+01 000000c0`81401180 00007fff`d15c36c8     : 00000000`00000000 00000000`00000246 00007fff`d15b1032 000001d7`adbc3580 : ntdll!KiUserExceptionDispatch+0x2e (TrapFrame @ 000000c0`814015a8)
+02 000000c0`81401928 00007fff`d15b1032     : 000001d7`adbc3580 ffffffff`ffffffff 000000c0`81402b00 000001d7`adbc3550 : dbgcore!_chkstk+0x38
+03 000000c0`81401940 00007fff`d15bddf5     : 000001d7`adbc08a8 00000000`00000be4 00004116`95a046ff 00000000`00000000 : dbgcore!Win32LiveSystemProvider::TibGetThreadTebInfo+0x12
+04 000000c0`81401970 00007fff`d15b4b21     : 000001d7`adbc34f0 000001d7`adbc34f0 00000000`00000002 000000c0`81402b50 : dbgcore!NtWin32LiveSystemProvider::GetThreadTebInfo+0xd5
+05 000000c0`814019e0 00007fff`d15b7b2c     : 000000c0`81402b50 00000000`00000168 000000c0`81402b50 00000000`00000168 : dbgcore!GenAllocateThreadObject+0x29d
+06 000000c0`814022c0 00007fff`d15a641a     : 00000000`00000000 000000c0`81402630 00000000`00000000 00000000`00021144 : dbgcore!GenGetProcessInfo+0x1c4
+07 000000c0`81402530 00007fff`d15a6eeb     : 00000000`00000000 00000000`00000000 000001d7`adbc0888 000001d7`adbc0860 : dbgcore!MiniDumpProvideDump+0x486
+08 000000c0`81402d80 00007fff`9ad6c138     : 00000000`00000000 00000000`00000000 000001d7`a2bdf610 00000000`00000000 : dbgcore!MiniDumpWriteDump+0x27b
+09 000000c0`81402e80 00007fff`9ad9fc51     : 000000c0`814030e0 00007fff`9ad571c2 00000000`00000000 00007fff`9adb4f5c : sl_interposer!slGetNewFrameToken+0x11668
+0a 000000c0`81403070 00007fff`d2b3a9c0     : 00007fff`9ad571c2 00000000`00000001 00007fff`9adc95b8 00000000`00000000 : sl_interposer!vkGetInstanceProcAddr+0x21ca1
+0b 000000c0`814030b0 00007fff`f3c729bf     : 00007fff`9ad9f8e6 00000000`00000000 00000000`00000000 000000c0`81403700 : VCRUNTIME140!__C_specific_handler+0xa0 [D:\a\_work\1\s\src\vctools\crt\vcruntime\src\eh\riscchandler.cpp @ 379] 
+0c 000000c0`81403140 00007fff`f3c22554     : 00000000`00000000 000000c0`814036b0 000000c0`81403d70 00000000`00000000 : ntdll!RtlpExecuteHandlerForException+0xf
+0d 000000c0`81403170 00007fff`f3c714ce     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlDispatchException+0x244
+0e 000000c0`81403880 00007fff`f3bed1f0     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!KiUserExceptionDispatch+0x2e (TrapFrame @ 000000c0`81403ca8)
+0f 000000c0`81404000 00007fff`f3bed00a     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlpLocateActivationContextSection+0xf4
+10 000000c0`814040a0 00007fff`f3bec773     : 00000000`00000000 000000c0`81404150 000000c0`81404161 000000c0`81404240 : ntdll!RtlpFindNextActivationContextSection+0xaa
+11 000000c0`81404100 00007fff`f3bec368     : 000000c0`81404380 000000c0`81404600 000000c0`8131b000 000000c0`81404210 : ntdll!RtlFindActivationContextSectionString+0xb3
+12 000000c0`814041c0 00007fff`f3beac3f     : 00000000`00000000 00000000`00000000 000000c0`81404610 00000000`00000000 : ntdll!sxsisol_SearchActCtxForDllName+0xb4
+13 000000c0`81404330 00007fff`f3bea613     : 00000000`00000000 000000c0`81404701 000001d7`a2b00000 000000c0`81404870 : ntdll!RtlDosApplyFileIsolationRedirection_Ustr+0x25f
+14 000000c0`814045b0 00007fff`f3bea3ac     : 00000000`00000000 000000c0`81404760 000001d7`a2b96f00 000000c0`81404704 : ntdll!LdrpApplyFileNameRedirection+0xff
+15 000000c0`81404650 00007fff`f3be6d02     : 000001d7`a2b96f00 000000c0`81404ad0 000001d7`a2b96f00 00007ff6`00800000 : ntdll!LdrpPreprocessDllName+0x4c
+16 000000c0`814046c0 00007fff`f3c00519     : 00000000`c000022d 000000c0`81404ad0 00007ff6`a0e74010 000001d7`a2b96f00 : ntdll!LdrpLoadForwardedDll+0xfa
+17 000000c0`814049d0 00007fff`f3c000a5     : 00000000`00000009 000001d7`a2b96f00 00000000`00000000 00000000`00000000 : ntdll!LdrpResolveProcedureAddress+0x125
+18 000000c0`81404b20 00007fff`f14a3c1c     : 00000000`00000019 00000000`00000000 00000000`008c008a 000001d7`abd3fa50 : ntdll!LdrGetProcedureAddressForCaller+0x2e5
+19 000000c0`81404c80 00007ff6`9fe4b07f     : 00000000`00009fbd 00000000`00000000 000000c0`81404d09 00000000`00000000 : KERNELBASE!GetProcAddressForCaller+0x6c
+1a 000000c0`81404cd0 00007ff6`9fe4b4a3     : 00000000`00009fbd 000000c0`81404db0 00000000`00009fbd 00007ff6`a23f3f78 : MGSDelta_Win64_Shipping!NVSDK_NGX_Parameter_SetVoidPointer+0x1bef
+1b 000000c0`81404d70 00007ff6`9fe4ea41     : 00630073`00610000 000000c0`81f7d0a0 00007fff`efa1b230 000000c0`81f7cd20 : MGSDelta_Win64_Shipping!NVSDK_NGX_Parameter_SetVoidPointer+0x2013
+1c 000000c0`81405000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0x81
+1d 000000c0`81405180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+1e 000000c0`81405300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+1f 000000c0`81405480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+20 000000c0`81405600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+21 000000c0`81405780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+22 000000c0`81405900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+23 000000c0`81405a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+24 000000c0`81405c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+25 000000c0`81405d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+26 000000c0`81405f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+27 000000c0`81406080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+28 000000c0`81406200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+29 000000c0`81406380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2a 000000c0`81406500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2b 000000c0`81406680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2c 000000c0`81406800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2d 000000c0`81406980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2e 000000c0`81406b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+2f 000000c0`81406c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+30 000000c0`81406e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+31 000000c0`81406f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+32 000000c0`81407100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+33 000000c0`81407280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+34 000000c0`81407400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+35 000000c0`81407580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+36 000000c0`81407700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+37 000000c0`81407880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+38 000000c0`81407a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+39 000000c0`81407b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3a 000000c0`81407d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3b 000000c0`81407e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3c 000000c0`81408000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3d 000000c0`81408180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3e 000000c0`81408300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+3f 000000c0`81408480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+40 000000c0`81408600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+41 000000c0`81408780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+42 000000c0`81408900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+43 000000c0`81408a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+44 000000c0`81408c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+45 000000c0`81408d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+46 000000c0`81408f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+47 000000c0`81409080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+48 000000c0`81409200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+49 000000c0`81409380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4a 000000c0`81409500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4b 000000c0`81409680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4c 000000c0`81409800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4d 000000c0`81409980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4e 000000c0`81409b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+4f 000000c0`81409c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+50 000000c0`81409e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+51 000000c0`81409f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+52 000000c0`8140a100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+53 000000c0`8140a280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+54 000000c0`8140a400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+55 000000c0`8140a580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+56 000000c0`8140a700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+57 000000c0`8140a880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+58 000000c0`8140aa00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+59 000000c0`8140ab80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5a 000000c0`8140ad00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5b 000000c0`8140ae80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5c 000000c0`8140b000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5d 000000c0`8140b180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5e 000000c0`8140b300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+5f 000000c0`8140b480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+60 000000c0`8140b600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+61 000000c0`8140b780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+62 000000c0`8140b900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+63 000000c0`8140ba80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+64 000000c0`8140bc00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+65 000000c0`8140bd80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+66 000000c0`8140bf00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+67 000000c0`8140c080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+68 000000c0`8140c200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+69 000000c0`8140c380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6a 000000c0`8140c500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6b 000000c0`8140c680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6c 000000c0`8140c800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6d 000000c0`8140c980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6e 000000c0`8140cb00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+6f 000000c0`8140cc80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+70 000000c0`8140ce00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+71 000000c0`8140cf80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+72 000000c0`8140d100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+73 000000c0`8140d280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+74 000000c0`8140d400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+75 000000c0`8140d580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+76 000000c0`8140d700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+77 000000c0`8140d880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+78 000000c0`8140da00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+79 000000c0`8140db80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7a 000000c0`8140dd00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7b 000000c0`8140de80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7c 000000c0`8140e000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7d 000000c0`8140e180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7e 000000c0`8140e300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+7f 000000c0`8140e480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+80 000000c0`8140e600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+81 000000c0`8140e780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+82 000000c0`8140e900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+83 000000c0`8140ea80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+84 000000c0`8140ec00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+85 000000c0`8140ed80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+86 000000c0`8140ef00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+87 000000c0`8140f080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+88 000000c0`8140f200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+89 000000c0`8140f380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8a 000000c0`8140f500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8b 000000c0`8140f680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8c 000000c0`8140f800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8d 000000c0`8140f980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8e 000000c0`8140fb00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+8f 000000c0`8140fc80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+90 000000c0`8140fe00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+91 000000c0`8140ff80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+92 000000c0`81410100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+93 000000c0`81410280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+94 000000c0`81410400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+95 000000c0`81410580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+96 000000c0`81410700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+97 000000c0`81410880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+98 000000c0`81410a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+99 000000c0`81410b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9a 000000c0`81410d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9b 000000c0`81410e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9c 000000c0`81411000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9d 000000c0`81411180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9e 000000c0`81411300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+9f 000000c0`81411480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a0 000000c0`81411600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a1 000000c0`81411780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a2 000000c0`81411900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a3 000000c0`81411a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a4 000000c0`81411c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a5 000000c0`81411d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a6 000000c0`81411f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a7 000000c0`81412080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a8 000000c0`81412200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+a9 000000c0`81412380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+aa 000000c0`81412500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ab 000000c0`81412680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ac 000000c0`81412800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ad 000000c0`81412980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ae 000000c0`81412b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+af 000000c0`81412c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b0 000000c0`81412e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b1 000000c0`81412f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b2 000000c0`81413100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b3 000000c0`81413280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b4 000000c0`81413400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b5 000000c0`81413580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b6 000000c0`81413700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b7 000000c0`81413880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b8 000000c0`81413a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+b9 000000c0`81413b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ba 000000c0`81413d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+bb 000000c0`81413e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+bc 000000c0`81414000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+bd 000000c0`81414180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+be 000000c0`81414300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+bf 000000c0`81414480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c0 000000c0`81414600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c1 000000c0`81414780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c2 000000c0`81414900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c3 000000c0`81414a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c4 000000c0`81414c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c5 000000c0`81414d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c6 000000c0`81414f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c7 000000c0`81415080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c8 000000c0`81415200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+c9 000000c0`81415380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ca 000000c0`81415500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+cb 000000c0`81415680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+cc 000000c0`81415800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+cd 000000c0`81415980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ce 000000c0`81415b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+cf 000000c0`81415c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d0 000000c0`81415e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d1 000000c0`81415f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d2 000000c0`81416100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d3 000000c0`81416280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d4 000000c0`81416400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d5 000000c0`81416580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d6 000000c0`81416700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d7 000000c0`81416880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d8 000000c0`81416a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+d9 000000c0`81416b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+da 000000c0`81416d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+db 000000c0`81416e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+dc 000000c0`81417000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+dd 000000c0`81417180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+de 000000c0`81417300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+df 000000c0`81417480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e0 000000c0`81417600 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e1 000000c0`81417780 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e2 000000c0`81417900 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e3 000000c0`81417a80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e4 000000c0`81417c00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e5 000000c0`81417d80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e6 000000c0`81417f00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e7 000000c0`81418080 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e8 000000c0`81418200 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+e9 000000c0`81418380 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ea 000000c0`81418500 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+eb 000000c0`81418680 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ec 000000c0`81418800 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ed 000000c0`81418980 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ee 000000c0`81418b00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ef 000000c0`81418c80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f0 000000c0`81418e00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f1 000000c0`81418f80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f2 000000c0`81419100 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f3 000000c0`81419280 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f4 000000c0`81419400 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f5 000000c0`81419580 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f6 000000c0`81419700 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f7 000000c0`81419880 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f8 000000c0`81419a00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+f9 000000c0`81419b80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+fa 000000c0`81419d00 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+fb 000000c0`81419e80 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+fc 000000c0`8141a000 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+fd 000000c0`8141a180 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+fe 000000c0`8141a300 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+ff 000000c0`8141a480 00007ff6`9fe4ea7a     : 00007fff`efa1b230 00007ff6`9fe4e9c0 000000c0`81f7ceb0 00007ff6`9fe4e9c0 : MGSDelta_Win64_Shipping!NVSDK_NGX_D3D12_GetFeatureRequirements+0xba
+0:000> lmvm
+          ^ Non-empty string required in 'lmvm'
+0:000> ************* Path validation summary **************
+0:000> Response                         Time (ms)     Location
+Last set context:
+              ^ Bad register error in 'Response                         Time (ms)     Location'
+0:000> Deferred                                       srv*
+Couldn't resolve error at 'eferred                                       srv*'
+0:000> *******************************************************************************
+0:000> *                                                                             *
+0:000> *      MCP Server Bridge Attached (enabled , not running, not connected)      *
+0:000> *                                                                             *
+0:000> *******************************************************************************
+0:000> ************* Preparing the environment for Debugger Extensions Gallery repositories **************
+0:000>    ExtensionRepository : Implicit
+Couldn't resolve error at 'xtensionRepository : Implicit'
+0:000>    UseExperimentalFeatureForNugetShare : true
+          ^ Missing whitespace after u in '   UseExperimentalFeatureForNugetShare : true'
+0:000>    AllowNugetExeUpdate : true
+No aliases
+            ^ Extra character error in '   AllowNugetExeUpdate : true'
+0:000>    NonInteractiveNuget : true
+          ^ Syntax error in '   NonInteractiveNuget : true'
+0:000>    AllowNugetMSCredentialProviderInstall : true
+No aliases
+            ^ Extra character error in '   AllowNugetMSCredentialProviderInstall : true'
+0:000>    AllowParallelInitializationOfLocalRepositories : true
+No aliases
+            ^ Extra character error in '   AllowParallelInitializationOfLocalRepositories : true'
+0:000>    -- Configuring repositories
+          ^ Syntax error in '   -- Configuring repositories'
+0:000>       ----> Repository : LocalInstalled, Enabled: true
+             ^ Syntax error in '      ----> Repository : LocalInstalled, Enabled: true'
+0:000>       ----> Repository : UserExtensions, Enabled: true
+             ^ Syntax error in '      ----> Repository : UserExtensions, Enabled: true'
+0:000> >>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+       ^ Syntax error in '>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds'
+0:000> ************* Waiting for Debugger Extensions Gallery to Initialize **************
+0:000> >>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.031 seconds
+       ^ Syntax error in '>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.031 seconds'
+0:000>    ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+          ^ Syntax error in '   ----> Repository : UserExtensions, Enabled: true, Packages count: 0'
+0:000>    ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+          ^ Syntax error in '   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46'
+0:000> Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Couldn't resolve error at 'icrosoft (R) Windows Debugger Version 10.0.29708.1000 AMD64'
+0:000> Copyright (c) Microsoft Corporation. All rights reserved.
+Couldn't resolve error at 'opyright (c) Microsoft Corporation. All rights reserved.'
+0:000> Loading Dump File [C:\CrashDumps\MGSDelta-Win64-Shipping.exe_261220_003239.dmp]
+       ^ Syntax error in 'Loading Dump File [C:\CrashDumps\MGSDelta-Win64-Shipping.exe_261220_003239.dmp]'
+0:000> User Mini Dump File with Full Memory : Only application data is available
+       ^ Missing whitespace after u in 'User Mini Dump File with Full Memory : Only application data is available'
+0:000> Comment: '
+Couldn't resolve error at 'omment: ''
+0:000> *** procdump64.exe  -accepteula -ma -e -w MGSDelta-Win64-Shipping.exe C:\CrashDumps
+0:000> *** Unhandled exception: C0000005.ACCESS_VIOLATION'
+0:000> ************* Path validation summary **************
+0:000> Response                         Time (ms)     Location
+Last set context:
+              ^ Bad register error in 'Response                         Time (ms)     Location'
+0:000> Deferred                                       srv*
+Couldn't resolve error at 'eferred                                       srv*'
+0:000> Symbol search path is: srv*
+Couldn't resolve error at 'ymbol search path is: srv*'
+0:000> Executable search path is: 
+Couldn't resolve error at 'xecutable search path is: '
+0:000> Windows 10 Version 19045 MP (8 procs) Free x64
+       ^ No runnable debuggees error in 'Windows 10 Version 19045 MP (8 procs) Free x64'
+0:000> Product: WinNt, suite: SingleUserTS Personal
+       ^ No runnable debuggees error in 'Product: WinNt, suite: SingleUserTS Personal'
+0:000> Edition build lab: 19041.1.amd64fre.vb_release.191206-1406
+Couldn't resolve error at 'ition build lab: 19041.1.amd64fre.vb_release.191206-1406'
+0:000> Debug session time: Sun Dec 20 00:32:39.000 2026 (UTC + 1:00)
+Couldn't resolve error at 'ebug session time: Sun Dec 20 00:32:39.000 2026 (UTC + 1:00)'
+0:000> System Uptime: 0 days 12:40:52.974
+Couldn't resolve error at 'ystem Uptime: 0 days 12:40:52.974'
+0:000> Process Uptime: 0 days 0:00:04.000
+       ^ No runnable debuggees error in 'Process Uptime: 0 days 0:00:04.000'
+0:000> ................................................................
+                                                                      ^ Syntax error in '................................................................'
+0:000> ......................................
+                                            ^ Syntax error in '......................................'
+0:000> Loading unloaded module list
+       ^ Syntax error in 'Loading unloaded module list'
+0:000> .........
+               ^ Syntax error in '.........'
+0:000> This dump file has an exception of interest stored in it.
+       ^ No runnable debuggees error in 'This dump file has an exception of interest stored in it.'
+0:000> The stored exception information can be accessed via .ecxr
+       ^ No runnable debuggees error in 'The stored exception information can be accessed via .ecxr'
+0:000> (180c.2ea0): Access violation - code c0000005 (first/second chance not available)
+       ^ Syntax error in '(180c.2ea0): Access violation - code c0000005 (first/second chance not available)'
+0:000> For analysis of this file, run !analyze -v
+Address expression missing from 'or analysis of this file, run !analyze -v'
+0:000> ntdll!RtlDispatchException+0x3e:
+       ^ Syntax error in 'ntdll!RtlDispatchException+0x3e:'
+0:000> 00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????
+       ^ Syntax error in '00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????'
+0:000> 0:000> !analyze -v
+       ^ Syntax error in '0:000> !analyze -v'
+0:000> ................................................................
+                                                                      ^ Syntax error in '................................................................'
+0:000> ......................................
+                                            ^ Syntax error in '......................................'
+0:000> Loading unloaded module list
+       ^ Syntax error in 'Loading unloaded module list'
+0:000> .........
+               ^ Syntax error in '.........'
+0:000> *******************************************************************************
+0:000> *                                                                             *
+0:000> *                        Exception Analysis                                   *
+0:000> *                                                                             *
+0:000> *******************************************************************************
+0:000> KEY_VALUES_STRING: 1
+Couldn't resolve error at 'EY_VALUES_STRING: 1'
+0:000>     Key  : AV.InvalidStackAccess
+Couldn't resolve error at 'ey  : AV.InvalidStackAccess'
+0:000>     Value: 1
+           ^ Syntax error in '    Value: 1'
+0:000>     Key  : AV.Type
+Couldn't resolve error at 'ey  : AV.Type'
+0:000>     Value: Write
+           ^ Syntax error in '    Value: Write'
+0:000>     Key  : Analysis.CPU.mSec
+Couldn't resolve error at 'ey  : Analysis.CPU.mSec'
+0:000>     Value: 9843
+           ^ Syntax error in '    Value: 9843'
+0:000>     Key  : Analysis.Elapsed.mSec
+Couldn't resolve error at 'ey  : Analysis.Elapsed.mSec'
+0:000>     Value: 56819
+           ^ Syntax error in '    Value: 56819'
+0:000>     Key  : Analysis.IO.Other.Mb
+Couldn't resolve error at 'ey  : Analysis.IO.Other.Mb'
+0:000>     Value: 42
+           ^ Syntax error in '    Value: 42'
+0:000>     Key  : Analysis.IO.Read.Mb
+Couldn't resolve error at 'ey  : Analysis.IO.Read.Mb'
+0:000>     Value: 1
+           ^ Syntax error in '    Value: 1'
+0:000>     Key  : Analysis.IO.Write.Mb
+Couldn't resolve error at 'ey  : Analysis.IO.Write.Mb'
+0:000>     Value: 60
+           ^ Syntax error in '    Value: 60'
+0:000>     Key  : Analysis.Init.CPU.mSec
+Couldn't resolve error at 'ey  : Analysis.Init.CPU.mSec'
+0:000>     Value: 1281
+           ^ Syntax error in '    Value: 1281'
+0:000>     Key  : Analysis.Init.Elapsed.mSec
+Couldn't resolve error at 'ey  : Analysis.Init.Elapsed.mSec'
+0:000>     Value: 31197
+           ^ Syntax error in '    Value: 31197'
+0:000>     Key  : Analysis.Memory.CommitPeak.Mb
+Couldn't resolve error at 'ey  : Analysis.Memory.CommitPeak.Mb'
+0:000>     Value: 2518
+           ^ Syntax error in '    Value: 2518'
+0:000>     Key  : Analysis.Version.DbgEng
+Couldn't resolve error at 'ey  : Analysis.Version.DbgEng'
+0:000>     Value: 10.0.29708.1000
+           ^ Syntax error in '    Value: 10.0.29708.1000'
+0:000>     Key  : Analysis.Version.Description
+Couldn't resolve error at 'ey  : Analysis.Version.Description'
+0:000>     Value: 10.2608.26.1 amd64fre
+           ^ Syntax error in '    Value: 10.2608.26.1 amd64fre'
+0:000>     Key  : Analysis.Version.Ext
+Couldn't resolve error at 'ey  : Analysis.Version.Ext'
+0:000>     Value: 1.2608.26.1
+           ^ Syntax error in '    Value: 1.2608.26.1'
+0:000>     Key  : Failure.Bucket
+Couldn't resolve error at 'ey  : Failure.Bucket'
+0:000>     Value: INVALID_STACK_ACCESS_INVALID_POINTER_WRITE_c0000005_dbgcore.dll!Win32LiveSystemProvider::TibGetThreadTebInfo
+           ^ Syntax error in '    Value: INVALID_STACK_ACCESS_INVALID_POINTER_WRITE_c0000005_dbgcore.dll!Win32LiveSystemProvider::TibGetThreadTebInfo'
+0:000>     Key  : Failure.Exception.Code
+Couldn't resolve error at 'ey  : Failure.Exception.Code'
+0:000>     Value: 0xc0000005
+           ^ Syntax error in '    Value: 0xc0000005'
+0:000>     Key  : Failure.Exception.IP.Address
+Couldn't resolve error at 'ey  : Failure.Exception.IP.Address'
+0:000>     Value: 0x7ffff3c2234e
+           ^ Syntax error in '    Value: 0x7ffff3c2234e'
+0:000>     Key  : Failure.Exception.IP.Module
+Couldn't resolve error at 'ey  : Failure.Exception.IP.Module'
+0:000>     Value: ntdll
+           ^ Syntax error in '    Value: ntdll'
+0:000>     Key  : Failure.Exception.IP.Offset
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+
+
+*******************************************************************************
+*                                                                             *
+*      MCP Server Bridge Attached (enabled , not running, not connected)      *
+*                                                                             *
+*******************************************************************************
+
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.015 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\CrashDumps\MGSDelta-Win64-Shipping.exe_261220_003239.dmp]
+User Mini Dump File with Full Memory : Only application data is available
+
+Comment: '
+*** procdump64.exe  -accepteula -ma -e -w MGSDelta-Win64-Shipping.exe C:\CrashDumps
+*** Unhandled exception: C0000005.ACCESS_VIOLATION'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+Symbol search path is: srv*
+Executable search path is: 
+Windows 10 Version 19045 MP (8 procs) Free x64
+Product: WinNt, suite: SingleUserTS Personal
+Edition build lab: 19041.1.amd64fre.vb_release.191206-1406
+Debug session time: Sun Dec 20 00:32:39.000 2026 (UTC + 1:00)
+System Uptime: 0 days 12:40:52.974
+Process Uptime: 0 days 0:00:04.000
+................................................................
+......................................
+Loading unloaded module list
+.........
+This dump file has an exception of interest stored in it.
+The stored exception information can be accessed via .ecxr
+(180c.2ea0): Access violation - code c0000005 (first/second chance not available)
+For analysis of this file, run !analyze -v
+ntdll!RtlDispatchException+0x3e:
+00007fff`f3c2234e 48895540        mov     qword ptr [rbp+40h],rdx ss:000000c0`81400ff0=????????????????
+0:000> !
+ is not extension gallery command
+No export  found
+0:000> |
+.  0	id: 180c	examine	name: E:\Games\METAL GEAR SOLID DELTA\MGSDelta\Binaries\Win64\MGSDelta-Win64-Shipping.exe
+0:000> lm m sl*
+Browse full module list
+start             end                 module name
+00007fff`98090000 00007fff`980ea000   sl_dlss_g   (deferred)             
+00007fff`980f0000 00007fff`98199000   sl_common   (deferred)             
+00007fff`9ad50000 00007fff`9adcf000   sl_interposer   (export symbols)       sl.interposer.dll
+0:000> lm m nv*
+Browse full module list
+start             end                 module name
+00007fff`9ae10000 00007fff`9af57000   nvspcap64   (deferred)             
+00007fff`b1790000 00007fff`b1947000   nvppex     (deferred)             
+00007fff`d5d20000 00007fff`db556000   nvwgf2umx   (export symbols)       nvwgf2umx.dll
+00007fff`dd8d0000 00007fff`e1664000   nvgpucomp64   (deferred)             
+00007fff`e6350000 00007fff`e642e000   NvMemMapStoragex   (deferred)             
+00007fff`e64a0000 00007fff`e6a26000   nvapi64    (deferred)             
+00007fff`e8260000 00007fff`e8324000   nvldumdx   (deferred)             
+
+Unloaded modules:
+00007fff`d5d20000 00007fff`db556000   nvwgf2umx.dll
+00007fff`dd8d0000 00007fff`e1664000   nvgpucomp64.dll
+00007fff`e6350000 00007fff`e642e000   NvMemMapStoragex.dll
+00007fff`e8260000 00007fff`e8324000   nvldumdx.dll
